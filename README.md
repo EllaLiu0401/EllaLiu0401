@@ -1,4 +1,4 @@
-### Hi, I'm Ella 👋
+### Hi, I'm Ella 😆
 
 AI engineer in Sydney, Australia. I deliver client AI products from discovery to production: LLM agents with tool calling, guardrails and evals, and the full-stack platforms around them.
 
